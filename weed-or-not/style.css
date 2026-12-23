@@ -331,7 +331,9 @@ footer p{padding:27.6px 34px 23.4px}
   #misconceptions p+p{margin-top:24px}
   .ans{grid-template-columns:minmax(0,300px) 1fr;gap:28px;margin-top:28px}
   .ans img{width:100%;margin:0!important}
-  footer p{padding:22px var(--p) 24px}
+  footer{font-size:12px;line-height:18px}
+  footer p{padding:8px var(--p)}
+  footer a{display:inline-block;padding-block:13px}
 }
 
 @media (max-width:600px){
