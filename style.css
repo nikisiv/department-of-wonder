@@ -141,4 +141,7 @@ footer p{padding-block:1.8125rem 1.75rem}
   form{grid-template-columns:1fr;gap:12px;margin-top:18px}
   input,button{height:54px}
   .mail{margin-top:56px;padding:18px 18px 22px}
+  footer{font-size:12px;line-height:18px}
+  footer p{padding-block:8px}
+  footer a{display:inline-block;padding-block:13px}
 }
