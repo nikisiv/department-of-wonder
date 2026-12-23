@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Department of Wonder</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Ready-to-teach science lesson packs for middle school, with illustrated videos, interactive games, printable zines and real-world investigations.">
+<link rel="canonical" href="https://nikisiv.github.io/department-of-wonder/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Department of Wonder">
+<meta property="og:url" content="https://nikisiv.github.io/department-of-wonder/">
+<meta property="og:title" content="Department of Wonder">
+<meta property="og:description" content="Ready-to-teach science lesson packs for middle school, with illustrated videos, interactive games, printable zines and real-world investigations.">
+<meta property="og:image" content="https://nikisiv.github.io/department-of-wonder/assets/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The Department of Wonder home page: ready-to-teach science lesson packs for middle school teachers">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/department-of-wonder.png">
+<link rel="preload" href="assets/boldonse.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/antic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/antic-bold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+
+<nav class="top" aria-label="Main"><div class="w">
+  <a class="brand" href="#top"><img src="assets/department-of-wonder.png" width="452" height="338" alt="Department of Wonder"></a>
+  <a class="tab" href="#top" aria-current="page">Home</a>
+</div></nav>
+
+<main class="w">
+  <header>
+    <h1><img src="assets/department-of-wonder-title.svg" width="555" height="78" alt="Department of Wonder"></h1>
+    <p>Spend less time planning and more time getting students curious. Explore ready-to-teach science lesson packs featuring illustrated videos, interactive games, printable zines and real-world investigations.</p>
+    <p class="who">Designed for middle school teachers.</p>
+  </header>
+
+  <picture><source media="(max-width:700px)" srcset="assets/tree-mobile.jpg" width="1200" height="900"><img class="art" src="assets/tree.jpg" width="1920" height="625" alt="Illustration of a pale, branching tree with golden tufts against a lilac sky"></picture>
+
+  <ul class="facts">
+    <li><span>NCERT Aligned</span></li>
+    <li><span>Ready to teach</span></li>
+    <li><span>Inquiry based</span></li>
+    <li><span>Printable resources</span></li>
+  </ul>
+
+  <section class="explore">
+    <h2>Explore Lesson Packs</h2>
+    <p>Browse by class or topic.</p>
+
+    <!-- The menus fill themselves from data-class and data-topic on the cards below -->
+    <div class="filters">
+      <select id="by-class" aria-label="Class"><option value="">All Classes</option></select>
+      <select id="by-topic" aria-label="Topic"><option value="">All topics</option></select>
+    </div>
+
+    <div class="packs">
+      <!-- One lesson pack. Copy this whole <article> to add another. -->
+      <article class="pack" data-class="Class 6" data-topic="Ecology">
+        <img src="assets/weed-or-not.jpg" width="1080" height="826" alt="Crayon illustration of a brown bird, bees and yellow flowers in a weedy patch">
+        <div class="text">
+          <h3>Weed or not?</h3>
+          <p>What if we are wrong about weeds?</p>
+          <p class="about">Students investigate a local plant patch, explore ecological relationships and use evidence to decide whether a plant should be removed.</p>
+          <p class="ncert">NCERT Class 6 Science · Chapter 2<br>Diversity in the Living World</p>
+          <p class="includes">Includes: Animated video, interactive game, printable activity booklet and investigation worksheet.</p>
+          <a class="btn" href="weed-or-not/index.html">Open lesson pack</a>
+        </div>
+      </article>
+    </div>
+    <p class="none" role="status" hidden>No lesson packs match yet. Try another class or topic.</p>
+  </section>
+
+  <section class="mail">
+    <h2>Mailing List</h2>
+    <p id="mail-about">Be the first to discover new lesson packs, classroom activities and free teaching resources.</p>
+    <!-- Sends each address to the Google Form "Wonder Yonder mailing list" -->
+    <form action="https://docs.google.com/forms/d/e/1FAIpQLSfH6gsnvXv5sLpvi2VoC8dntR6D5SfAF8naWO-6dHmpm2VgfQ/formResponse" method="post" target="_blank">
+      <input type="email" name="entry.1406803363" required autocomplete="email" placeholder="Enter email address" aria-label="Email address" aria-describedby="mail-about">
+      <button>Keep me posted</button>
+    </form>
+    <p class="note" role="status" hidden></p>
+  </section>
+</main>
+
+<footer><p class="w"><a href="https://wonder-yonder.com">A Wonder Yonder Product</a></p></footer>
+<script src="script.js"></script>
+</body>
+</html>
