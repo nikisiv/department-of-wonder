@@ -1,20 +1,39 @@
 {
   const $ = s => document.querySelector(s);
 
-  // Class and topic menus
-  const packs = [...document.querySelectorAll('.pack')], menus = { class: $('#by-class'), topic: $('#by-topic') };
-  const values = (pack, key) => pack.dataset[key].split(',').map(v => v.trim());
-  for (const key in menus) {
-    [...new Set(packs.flatMap(p => values(p, key)))]
-      .sort((a, b) => a.localeCompare(b, 'en', { numeric: true }))
-      .forEach(v => menus[key].add(new Option(v, v)));
-    menus[key].addEventListener('change', filter);
+  // Tabs: each has its own address (#games, #videos, #zines), so it can be shared
+  const sections = [...document.querySelectorAll('.explore')], tabs = [...document.querySelectorAll('.tabs a')];
+  const show = () => {
+    const open = sections.find(s => '#' + s.id === location.hash) || sections[0];
+    sections.forEach(s => s.hidden = s !== open);
+    tabs.forEach(t => t.hash === '#' + open.id ? t.setAttribute('aria-current', 'true') : t.removeAttribute('aria-current'));
+  };
+  tabs.forEach(t => t.addEventListener('click', e => {
+    if (e.metaKey || e.ctrlKey || e.shiftKey) return;
+    e.preventDefault(); // switch without the page jumping
+    history.pushState(null, '', t.hash);
+    show();
+  }));
+  addEventListener('popstate', show);
+  addEventListener('hashchange', show);
+  show();
+
+  // Class and topic menus, filled from the cards in each section
+  for (const section of sections) {
+    const cards = [...section.querySelectorAll('.pack')], menus = [...section.querySelectorAll('select')];
+    const values = (card, key) => (card.dataset[key] || '').split(',').map(v => v.trim()).filter(Boolean);
+    const filter = () => {
+      cards.forEach(c => c.hidden = menus.some(m => m.value && !values(c, m.dataset.by).includes(m.value)));
+      section.querySelector('.none').hidden = cards.some(c => !c.hidden);
+    };
+    for (const menu of menus) {
+      [...new Set(cards.flatMap(c => values(c, menu.dataset.by)))]
+        .sort((a, b) => a.localeCompare(b, 'en', { numeric: true }))
+        .forEach(v => menu.add(new Option(v, v)));
+      menu.addEventListener('change', filter);
+    }
+    filter();
   }
-  function filter() {
-    packs.forEach(p => p.hidden = Object.keys(menus).some(k => menus[k].value && !values(p, k).includes(menus[k].value)));
-    $('.none').hidden = packs.some(p => !p.hidden);
-  }
-  filter();
 
   // Mailing list: adds the address to the Google Form without leaving the page
   const form = $('.mail form'), note = $('.mail .note'), button = $('.mail button');

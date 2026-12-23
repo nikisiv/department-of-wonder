@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <title>Department of Wonder</title>
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Ready-to-teach science lesson packs for middle school, with illustrated videos, interactive games, printable zines and real-world investigations.">
+<meta name="description" content="Ready-to-teach, NCERT-aligned science lesson packs with animated videos, interactive games, printable activities and hands-on investigations.">
 <link rel="canonical" href="https://nikisiv.github.io/department-of-wonder/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Department of Wonder">
 <meta property="og:url" content="https://nikisiv.github.io/department-of-wonder/">
 <meta property="og:title" content="Department of Wonder">
-<meta property="og:description" content="Ready-to-teach science lesson packs for middle school, with illustrated videos, interactive games, printable zines and real-world investigations.">
+<meta property="og:description" content="Ready-to-teach, NCERT-aligned science lesson packs with animated videos, interactive games, printable activities and hands-on investigations.">
 <meta property="og:image" content="https://nikisiv.github.io/department-of-wonder/assets/share.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -38,25 +38,23 @@
 
   <picture><source media="(max-width:700px)" srcset="assets/tree-mobile.jpg" width="1200" height="900"><img class="art" src="assets/tree.jpg" width="1920" height="625" alt="Illustration of a pale, branching tree with golden tufts against a lilac sky"></picture>
 
-  <ul class="facts">
-    <li><span>NCERT Aligned</span></li>
-    <li><span>Ready to teach</span></li>
-    <li><span>Inquiry based</span></li>
-    <li><span>Printable resources</span></li>
-  </ul>
+  <nav class="tabs" aria-label="Resources">
+    <a href="#lesson-packs">Lesson Packs</a>
+    <a href="#games">Games</a>
+    <a href="#videos">Animated Videos</a>
+    <a href="#zines">Printable Zines</a>
+  </nav>
 
-  <section class="explore">
+  <!-- One section per tab. To add an item, copy a whole <article> and change its picture, text and link.
+       data-class and data-topic fill the two menus; leave data-class out if there is no class yet. -->
+  <section class="explore" id="lesson-packs">
     <h2>Explore Lesson Packs</h2>
     <p>Browse by class or topic.</p>
-
-    <!-- The menus fill themselves from data-class and data-topic on the cards below -->
     <div class="filters">
-      <select id="by-class" aria-label="Class"><option value="">All Classes</option></select>
-      <select id="by-topic" aria-label="Topic"><option value="">All topics</option></select>
+      <select data-by="class" aria-label="Class"><option value="">All Classes</option></select>
+      <select data-by="topic" aria-label="Topic"><option value="">All topics</option></select>
     </div>
-
     <div class="packs">
-      <!-- One lesson pack. Copy this whole <article> to add another. -->
       <article class="pack" data-class="Class 6" data-topic="Ecology">
         <img src="assets/weed-or-not.jpg" width="1080" height="826" alt="Crayon illustration of a brown bird, bees and yellow flowers in a weedy patch">
         <div class="text">
@@ -65,11 +63,87 @@
           <p class="about">Students investigate a local plant patch, explore ecological relationships and use evidence to decide whether a plant should be removed.</p>
           <p class="ncert">NCERT Class 6 Science · Chapter 2<br>Diversity in the Living World</p>
           <p class="includes">Includes: Animated video, interactive game, printable activity booklet and investigation worksheet.</p>
-          <a class="btn" href="weed-or-not/index.html">Open lesson pack</a>
+          <a class="btn" href="weed-or-not/index.html" target="_blank" rel="noopener">Open lesson pack <span class="sr">(opens in a new tab)</span></a>
         </div>
       </article>
     </div>
-    <p class="none" role="status" hidden>No lesson packs match yet. Try another class or topic.</p>
+    <p class="none" role="status" hidden>Nothing matches yet. Try another class or topic.</p>
+  </section>
+
+  <section class="explore" id="games">
+    <h2>Explore Games</h2>
+    <p>Browse by class or topic.</p>
+    <div class="filters">
+      <select data-by="class" aria-label="Class"><option value="">All Classes</option></select>
+      <select data-by="topic" aria-label="Topic"><option value="">All topics</option></select>
+    </div>
+    <div class="packs">
+      <article class="pack" data-class="Class 6" data-topic="Ecology">
+        <img src="assets/weed-or-not-game.jpg" width="814" height="623" alt="Illustration of dark lantana bushes with orange flowers">
+        <div class="text">
+          <h3>Weed or not?</h3>
+          <p class="about">Is it a weed? Find the 8 creatures living in a roadside patch, move purslane from a cricket ground to a kitchen to a meadow, then play two quick games: heal a storm-hit beach with a pioneer vine, and watch invasive lantana take over a forest.</p>
+          <a class="btn" href="https://nikisiv.github.io/weed-or-not/" target="_blank" rel="noopener">Play now <span class="sr">(opens in a new tab)</span></a>
+        </div>
+      </article>
+      <article class="pack" data-topic="Human body">
+        <img src="assets/glucose-where-to.jpg" width="1000" height="764" alt="Illustration of a girl with long purple hair eating a meal">
+        <div class="text">
+          <h3>Glucose, where to?</h3>
+          <p class="about">Glucose, where to? is a hand-drawn interactive explainer about what happens to the food we eat. Tap the spoon, spot the glucose and insulin in the stomach and bloodstream, then drag a slider to compare a body where insulin works with one where it doesn’t, across the cell, the blood, energy and you.</p>
+          <a class="btn" href="https://nikisiv.github.io/glucose-where-to/" target="_blank" rel="noopener">Play now <span class="sr">(opens in a new tab)</span></a>
+        </div>
+      </article>
+    </div>
+    <p class="none" role="status" hidden>Nothing matches yet. Try another class or topic.</p>
+  </section>
+
+  <section class="explore" id="videos">
+    <h2>Explore Animated Videos</h2>
+    <p>Browse by class or topic.</p>
+    <div class="filters">
+      <select data-by="class" aria-label="Class"><option value="">All Classes</option></select>
+      <select data-by="topic" aria-label="Topic"><option value="">All topics</option></select>
+    </div>
+    <div class="packs">
+      <article class="pack" data-class="Class 6" data-topic="Ecology">
+        <img src="assets/weeds-video.jpg" width="938" height="717" alt="Video title card with yellow weeds, butterflies and bees">
+        <div class="text">
+          <h3>What if we are wrong about weeds?</h3>
+          <p class="about">What makes a plant a weed? Watch this animated explainer to discover the surprising roles weeds play in our ecosystems.</p>
+          <a class="btn" href="https://www.youtube.com/watch?v=b1X5UkVNHX8" target="_blank" rel="noopener">Watch now <span class="sr">(opens in a new tab)</span></a>
+        </div>
+      </article>
+      <article class="pack" data-topic="Computer Science, Art &amp; Craft">
+        <img src="assets/weavers-video.jpg" width="938" height="717" alt="Video title card with hands weaving bright cloth">
+        <div class="text">
+          <h3>Did you know weavers were the OG coders?</h3>
+          <p class="about">Were weavers the original coders? Watch this animated explainer to discover how weaving patterns and punched cards helped shape the history of computing.</p>
+          <a class="btn" href="https://youtu.be/XThOvo7KenU" target="_blank" rel="noopener">Watch now <span class="sr">(opens in a new tab)</span></a>
+        </div>
+      </article>
+    </div>
+    <p class="none" role="status" hidden>Nothing matches yet. Try another class or topic.</p>
+  </section>
+
+  <section class="explore" id="zines">
+    <h2>Explore Printable Zines</h2>
+    <p>Browse by class or topic.</p>
+    <div class="filters">
+      <select data-by="class" aria-label="Class"><option value="">All Classes</option></select>
+      <select data-by="topic" aria-label="Topic"><option value="">All topics</option></select>
+    </div>
+    <div class="packs">
+      <article class="pack" data-class="Class 6" data-topic="Ecology">
+        <img src="assets/weed-or-not-zine.jpg" width="1000" height="767" alt="The printable zine sheet, with eight illustrated pages about weeds">
+        <div class="text">
+          <h3>Weed or not?</h3>
+          <p class="about">Download and fold this A4 illustrated sheet into your own 8-page mini booklet. Fill in your thoughts, observations and doodles, make it truly yours.</p>
+          <a class="btn" href="weed-or-not/downloads/weed-or-not-zine.pdf" target="_blank" rel="noopener">Download now <span class="sr">(opens in a new tab)</span></a>
+        </div>
+      </article>
+    </div>
+    <p class="none" role="status" hidden>Nothing matches yet. Try another class or topic.</p>
   </section>
 
   <section class="mail">
@@ -84,7 +158,7 @@
   </section>
 </main>
 
-<footer><p class="w"><a href="https://wonder-yonder.com">A Wonder Yonder Product</a></p></footer>
+<footer><p class="w"><a href="https://wonder-yonder.com" target="_blank" rel="noopener">A Wonder Yonder Product <span class="sr">(opens in a new tab)</span></a></p></footer>
 <script src="script.js"></script>
 </body>
 </html>

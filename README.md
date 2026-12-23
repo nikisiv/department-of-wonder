@@ -5,9 +5,13 @@
 
 Live address: https://nikisiv.github.io/department-of-wonder/
 
-## Adding a lesson pack
-1. Put the new pack in its own folder next to `weed-or-not/`.
-2. In the home page's `index.html`, copy the whole `<article class="pack">` block and change its picture, text, link, `data-class` and `data-topic`. The class and topic menus update themselves. For more than one class, separate them with commas, for example `data-class="Class 6, Class 7"`.
+## Adding something new
+The home page has four sections: Lesson Packs, Games, Animated Videos and Printable Zines.
+1. In `index.html`, find the section, copy a whole `<article class="pack">` block and change its picture, text and link.
+2. Set `data-class` and `data-topic`. The two menus update themselves. Separate several classes or topics with commas, for example `data-class="Class 6, Class 7"`, or leave `data-class` out if there isn't one yet.
+3. A new lesson pack goes in its own folder next to `weed-or-not/`.
+
+Each section has its own address: add `#games`, `#videos` or `#zines` to the end of the page address.
 
 ## Mailing list
 Sign-ups go to the Google Form "Wonder Yonder mailing list". To use another form, change the address and the `entry.` number on the form in `index.html`.
