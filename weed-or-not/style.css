@@ -62,10 +62,10 @@ button,input{font:inherit;letter-spacing:inherit;color:inherit}
 .left .dots{margin-top:33px}
 .ncert{padding:37px 30px 38.2px 38px}
 .ncert+.ncert{border-top:2px solid}
-.ncert p{margin-top:12.6px;line-height:28.2px}
-.ncert p+p{margin-top:26.8px}
+.ncert p{margin-top:12.6px;font-size:19px;line-height:24px}
+.ncert p+p{margin-top:22px}
 .ncert b,.ncert small{display:block}
-.ncert small{font-size:18.67px;line-height:24px;margin-top:-.5px}
+.ncert small{font-size:15.5px;line-height:21px;margin-top:2px}
 
 /* Think, See, Play, Do */
 .step{border-top:2px solid;overflow:clip}
@@ -256,8 +256,8 @@ footer p{padding:27.6px 34px 23.4px}
   .left .dots{margin-top:16px}
   .right{border-left:0;border-top:2px solid}
   .ncert{padding:26px var(--p) 28px}
-  .ncert p{line-height:26px}
-  .ncert small{font-size:var(--small);margin-top:2px}
+  .ncert p{font-size:16px;line-height:22px}
+  .ncert small{font-size:14px;line-height:19px;margin-top:2px}
   .dots li{padding-left:28px;margin-top:6px}
   .dots li::before{left:6px;top:12px}
 
